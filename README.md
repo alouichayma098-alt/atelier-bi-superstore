@@ -1,1 +1,1 @@
-# atelier-bi-superstore
+- Mise à jour de la documentation du projet (`atelier-bi-superstore`) et préparation de la fusion vers `main`.
